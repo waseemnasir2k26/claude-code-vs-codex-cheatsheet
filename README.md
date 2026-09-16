@@ -2,6 +2,11 @@
 
 I gave **Claude Code** and **Codex** the same brain and ran them on real client work — not benchmarks. Design, video editing, automation, and a full dev build.
 
+## Status
+
+Last reviewed: September 2026 · release v2026.09
+
+
 **Final score: Claude Code 3 – 1 Codex.**
 
 | Round                                   | Winner             |
