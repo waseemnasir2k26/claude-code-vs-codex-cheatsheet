@@ -1,0 +1,4 @@
+- claude-code-vs-codex-cheatsheet is a public cheat sheet comparing Claude Code and Codex across four rounds of real client work (design, video editing, automation, development), as a static index.html plus a 5-page PDF playbook.
+- State: content unchanged since the June 2026 PDF pagination fix; published on GitHub Pages.
+- Re-reviewed October 2026: README, file tree and commit history re-read; documentation and version metadata only, no code changes. Both README links (GitHub profile and the GitHub Pages site) returned HTTP 200.
+- Known gaps: no LICENSE; no build tooling, so the PDF is produced by hand from index.html and the two can drift; the comparison reflects mid-2026 tool versions and is not re-run monthly.

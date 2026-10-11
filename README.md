@@ -4,7 +4,7 @@ I gave **Claude Code** and **Codex** the same brain and ran them on real client 
 
 ## Status
 
-Last reviewed: September 2026 · release v2026.09
+Last reviewed: October 2026 · release v2026.10
 
 
 **Final score: Claude Code 3 – 1 Codex.**
@@ -39,3 +39,11 @@ Everything is real, copy-pasteable, and $0 to run.
 
 Built by **Waseem Nasir** · [SkynetLabs](https://github.com/waseemnasir2k26) — AI agents, automations & sites.
 Comment **STACK** on the video for more.
+
+## Work with SkynetLabs
+
+Built by [Waseem Nasir](https://www.skynetjoe.com/?utm_source=github&utm_medium=readme&utm_campaign=claude-code-vs-codex-cheatsheet) at SkynetLabs — n8n + AI automation for small businesses.
+
+- Hire on Fiverr: https://www.fiverr.com/agencies/skynetjoellc
+- Hire on Upwork: https://www.upwork.com/freelancers/muhammadwaseemnasir
+- Book a free call: https://calendly.com/skynetlabs/schedule-a-free-consultation
