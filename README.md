@@ -4,7 +4,7 @@ I gave **Claude Code** and **Codex** the same brain and ran them on real client 
 
 ## Status
 
-Last reviewed: October 2026 · release v2026.10
+Last reviewed: November 2026 · release v2026.11
 
 
 **Final score: Claude Code 3 – 1 Codex.**

@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented in this file.
 
+## [2026.11] - 2026-12-01
+
+- November 2026 maintenance release (2026-12-01): documentation only, no code changes. Last code commit: 2026-11-03.
+- Security: full-history secret scan (gitleaks) found no live secrets; Dependabot alerts and security-update pull requests are now on.
+- Backup: full mirror of the repository verified on 2026-11-30.
+
 ## [2026.10] - 2026-10-12
 
 - claude-code-vs-codex-cheatsheet is a public cheat sheet comparing Claude Code and Codex across four rounds of real client work (design, video editing, automation, development), as a static index.html plus a 5-page PDF playbook.
